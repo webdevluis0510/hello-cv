@@ -8,8 +8,8 @@
 const APP = {
 
   // ---------- About your app ----------
-  title: "CHANGE_ME: your app's name",
-  purpose: "CHANGE_ME: one sentence. Who is it for, and what does it help them decide?",
+  title: "Shoe Type Classifier"
+  purpose: "Helps you identify whether a shoe is a sneaker, sandal, or boot.",
 
   // ---------- Test mode ----------
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
@@ -33,8 +33,7 @@ const APP = {
   // ---------- Classification and detection ----------
 
   // Alert: show a big message (and vibrate, if the phone can) when one class appears.
-  alert: { on: false, className: "CHANGE_ME", text: "CHANGE_ME: what the alert says" },
-
+  alert: { on: true, className: "sneaker", text: "Sneaker detected!" },
   // Guide the user: tell them when the picture is too dark or too blurry.
   // Detection apps also say "Move closer" when the objects look very small.
   guide: { on: false, tooDarkBelow: 60, tooBlurryBelow: 40, moveCloserBelow: 0.02 },
@@ -45,13 +44,14 @@ const APP = {
   // ---------- Classification only ----------
 
   // A message for each class. Use your own class names, exactly as in classes.json.
-  messages: {
-    on: false,
-    text: {
-      "CHANGE_ME class name": "CHANGE_ME: what the user should do",
-      "CHANGE_ME other class": "CHANGE_ME: what the user should do",
-    },
+ messages: {
+  on: true,
+  text: {
+    "sneaker": "Sneaker detected. Good for running or casual wear.",
+    "sandal": "Sandal detected. Open-toe, warm weather shoe.",
+    "boot": "Boot detected. Good for cold weather or outdoor use.",
   },
+},
 
   // Results history: list the last few answers with their confidence.
   history: { on: false, size: 5 },

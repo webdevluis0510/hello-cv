@@ -1,0 +1,19 @@
+{
+  "task": "classification",
+  "best_run": "baseline: MobileNetV2",
+  "base_model": "MobileNetV2",
+  "image_size": 224,
+  "resize": "pad",
+  "pad_color": [
+    0,
+    0,
+    0
+  ],
+  "input": "RGB pixels 0-255",
+  "classes": [
+    "boot",
+    "sandal",
+    "sneaker"
+  ],
+  "test_accuracy": 0.75
+}

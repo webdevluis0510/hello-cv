@@ -8,7 +8,7 @@
 const APP = {
 
   // ---------- About your app ----------
-  title: "Shoe Type Classifier"
+  title: "Shoe Type Classifier",
   purpose: "Helps you identify whether a shoe is a sneaker, sandal, or boot.",
 
   // ---------- Test mode ----------

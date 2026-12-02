@@ -49,7 +49,7 @@ const APP = {
   text: {
     "sneaker": "Sneaker detected. Good for running or casual wear.",
     "sandal": "Sandal detected. Open-toe, warm weather shoe.",
-    "boot": "Boot detected. Good for cold weather or outdoor use.",
+    "boot": "Boot detected. Good for cold weather or outdoor use."
   },
 },
 

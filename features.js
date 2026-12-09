@@ -16,6 +16,7 @@ const APP = {
   //         every answer shows its confidence and the time it took.
   // false = the finished app that other people use.
   testMode:true,
+  modelFile: "model-8bit.onnx",
 
   // ---------- "Not sure" ----------
   // From 0 to 1. If the model's confidence is lower than this, the app says

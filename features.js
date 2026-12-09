@@ -15,7 +15,7 @@ const APP = {
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
   //         every answer shows its confidence and the time it took.
   // false = the finished app that other people use.
-  testMode:false,
+  testMode:true,
 
   // ---------- "Not sure" ----------
   // From 0 to 1. If the model's confidence is lower than this, the app says

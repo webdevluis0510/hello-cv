@@ -37,7 +37,7 @@
     try {
       NAMES = await (await fetch("model/classes.json", { cache: "no-store" })).json();
     } catch (e) { throw new Error("model/classes.json is missing or broken. Copy it from your CAI121_project2_models folder in Drive."); }
-    const r = await fetch("model/model.onnx", { cache: "no-store" });
+    const r = await fetch(`model/${A.modelFile || "model.onnx" }`, { cache: "no-store" });
     if (!r.ok) throw new Error("model/model.onnx is missing. Copy it from your CAI121_project2_models folder in Drive.");
     const bytes = new Uint8Array(await r.arrayBuffer());
     ort.env.wasm.wasmPaths = new URL("ort/", location.href).href;

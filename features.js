@@ -15,7 +15,7 @@ const APP = {
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
   //         every answer shows its confidence and the time it took.
   // false = the finished app that other people use.
-  testMode:true,
+  testMode:false,
   modelFile: "model-8bit.onnx",
 
   // ---------- "Not sure" ----------
@@ -23,7 +23,7 @@ const APP = {
   // "Not sure" (classification) or hides the box (detection).
   // Start at 0 so you see every answer. Raise it later (for example 0.7).
   // (Detection apps never show boxes below 0.25, so for detection 0 works like 0.25.)
-  notSure: 0,
+  notSure: 0.7,
   notSureText: "Not sure. Try a closer or clearer view.",
 
   // =================================================================
